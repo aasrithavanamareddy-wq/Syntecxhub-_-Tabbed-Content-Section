@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabbed Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Tabbed Interface</h1>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('overview')">
+            Overview
+        </button>
+
+        <button class="tab-btn" onclick="showTab('info')">
+            Info
+        </button>
+
+        <button class="tab-btn" onclick="showTab('contact')">
+            Contact
+        </button>
+    </div>
+
+    <div class="tab-content active-content" id="overview">
+        <h2>Overview</h2>
+        <p>
+            Welcome to our website. This section provides a brief
+            overview of our services and features.
+        </p>
+    </div>
+
+    <div class="tab-content" id="info">
+        <h2>Info</h2>
+        <p>
+            Here you can find detailed information about our products,
+            mission, and company background.
+        </p>
+    </div>
+
+    <div class="tab-content" id="contact">
+        <h2>Contact</h2>
+        <p>Email: example@email.com</p>
+        <p>Phone: +91 9876543210</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
